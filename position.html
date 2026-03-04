@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Positioning Full Example</title>
+  <style>
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* 1️⃣ Sticky Header */
+    .header {
+      position: sticky;
+      top: 0;
+      background: black;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    /* 2️⃣ Static (Default) */
+    .static-box {
+      background: lightgray;
+      padding: 20px;
+      /* margin: 20px; */
+      /* left:200px; */
+    }
+
+    /* 3️⃣ Relative */
+    .relative-box {
+      position: relative;
+      /* top: 20px; */
+      left: 80px;
+      background: lightblue;
+      padding: 20px;
+      /* margin: 20px; */
+    }
+
+    /* 4️⃣ Absolute inside Relative */
+    .parent {
+      /* position: relative; */
+      background: lightgreen;
+      height: 200px;
+      margin: 20px;
+    }
+
+    .absolute-box {
+      position: absolute;
+      top: 2px;
+      right: 20px;
+      background: red;
+      color: white;
+      padding: 10px;
+    }
+
+    /* 5️⃣ Fixed Button */
+    .fixed-box {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: purple;
+      color: white;
+      padding: 15px;
+      border-radius: 50%;
+    }
+
+    /* z-index Example */
+    .z-box1 {
+      position: absolute;
+      top: 100px;
+      left: 100px;
+      width: 150px;
+      height: 150px;
+      background: orange;
+      z-index: 1;
+    }
+
+    .z-box2 {
+      position: absolute;
+      top: 130px;
+      left: 130px;
+      width: 150px;
+      height: 150px;
+      background: blue;
+      z-index: 2;
+    }
+
+    .float {
+     float: none;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Sticky -->
+  <div class="header">Sticky Header</div>
+
+  <!-- Static -->
+  <div class="static-box">
+    This is Static (default position)
+  </div>
+
+  <!-- Relative -->
+  <div class="relative-box">
+    This is Relative (moved from original position)
+  </div>
+
+  <!-- Absolute -->
+  <div class="parent">
+    Parent (Relative)
+    <div class="absolute-box">Absolute Box</div>
+  </div>
+
+  <!-- Z-Index -->
+  <div class="z-box1"></div>
+  <!-- <div class="z-box2"></div> -->
+
+  <!-- Fixed -->
+  <div class="fixed-box">+</div>
+
+  <p class="float">float</p>
+  <p class="float">float</p>
+
+</body>
+</html>
